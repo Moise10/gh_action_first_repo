@@ -1,0 +1,11 @@
+name: My first_action
+on: [push]
+jobs:
+  first-job:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Print greetings
+        run: echo "Hello world"
+      - name: Print GoodBye
+        run: echo "Done - Bye"
+        
